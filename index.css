@@ -1,0 +1,16 @@
+p {
+    color: white;
+}
+
+button:active {
+    opacity: 0.5;
+}
+
+input {
+    color: white;
+    text-align: center;
+    background-color: rgb(59, 52, 52);
+    border: solid rgb(20, 18, 18);
+    padding: 10px;
+    border-radius: 15px;
+}
